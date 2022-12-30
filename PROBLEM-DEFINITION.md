@@ -1,6 +1,6 @@
 # List of objectives
 |SL NO|OBJECTIVES|
-|.....|..........|
+|-----|----------|
 |1|Device should be portable|
 |2|Device should be automatic|
 |3|Device should be stable|
@@ -11,7 +11,7 @@ Design a automatic ball shooting machine. The machine should be portable and use
 
 # List of constraints|
 |SL NO|CONSTRAINTS|
-|.....|...........|
+|-----|-----------|
 |1|The device shoot be 2 feet in length 2 feet in breath 2 feet in height|
 |2|The weight should be around less than 3kg|
 |3|The range of ball launching should be 1 meter|
@@ -23,7 +23,7 @@ Design a automatic ball shooting machine. The machine should be portable and use
 
 # List of functions
 |SL NO|FUNCTIONS|
-|.....|.........|
+|-----|---------|
 |1|It should launch the ball|
 |2|Launches the ball at different angle|
 |3|Launches the ball at different direction|
