@@ -9,7 +9,7 @@
 ## Problem Definition 1.1
 Design a automatic ball shooting machine. The machine should be portable and user friendly. It should be stable when kept on the surface.
 
-# List of constraints|
+# List of constraints
 |SL NO|CONSTRAINTS|
 |-----|-----------|
 |1|The device shoot be 2 feet in length 2 feet in breath 2 feet in height|
