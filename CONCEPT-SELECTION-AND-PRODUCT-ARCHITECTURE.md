@@ -10,6 +10,14 @@
 # Pugh chart for concept Design selection
 |SL NO|OBJECTIVES|SCORES|CONCEPT DESIGN 1|CONCEPT DESIGN 2|CONCEPT DESIGN 3|CONCEPT DESIGN 4|
 |-----|----------|------|----------------|----------------|----------------|----------------|
+|1|Cost|6|+|+|+|Dautam|
+|2|Portability|7|++|+|-|Dautam|
+|3|Use of standard parts|8|+|+|+|Dautam|
+|4|Safety|9|+|-|-|Dautam|
+|5|User friendly|5|+|+|+|Dautam|
+|-|-|Positive|48|19|13|0|
+|-|-|Negative|0|-9|-22|0|
+|-|-|Total score|48|10|-9|0|
 
 # Selected Design
 ![image](https://user-images.githubusercontent.com/120376767/212557995-796918fd-8bce-43e9-aa07-c4452a4181a8.png)
