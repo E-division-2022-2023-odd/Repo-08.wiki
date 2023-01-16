@@ -28,3 +28,6 @@
 # Subsystem list
 |SL NO|SUBSYSTEMS|
 |-----|----------|
+|1|Handling unit|
+|2|Launching unit|
+|3|Notification unit|
