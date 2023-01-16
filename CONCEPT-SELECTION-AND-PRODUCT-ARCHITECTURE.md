@@ -39,3 +39,17 @@ HANDLING UNIT
 |Spatial|Yes|Yes|
 |Data|No|No|
 |Material|Yes|No|
+
+LAUNCHING UNIT
+|Interaction|Handling  unit|Notification unit|
+|-----------|--------------|-----------------|
+|Spatial|Yes|Yes|
+|Data|No|No|
+|Material|Yes|No|
+
+NOTIFICATION UNIT
+|Interaction|Handling  unit|Notification unit|
+|-----------|--------------|-----------------|
+|Spatial|No|Yes|
+|Data|No|No|
+|Material|No|Yes|
