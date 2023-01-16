@@ -31,3 +31,11 @@
 |1|Handling unit|
 |2|Launching unit|
 |3|Notification unit|
+
+# Interaction details
+HANDLING UNIT
+|Interaction|Launching unit|Notification unit|
+|-----------|--------------|-----------------|
+|Spatial|Yes|Yes|
+|Data|No|No|
+|Material|Yes|No|
