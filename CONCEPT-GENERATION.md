@@ -16,11 +16,11 @@
 ## CONCEPT DESIGNS
  Design 1
 
-![image](https://user-images.githubusercontent.com/120376767/212556416-0c7107ca-e7ae-41e9-8773-105553da5d19.png)
+![image](https://user-images.githubusercontent.com/120376767/214043475-b9f19785-98c5-4b4c-a3ca-87efac2de1e4.png)
 
  Design 2
 
-![image](https://user-images.githubusercontent.com/120376767/212557341-efb25cfb-fee6-4166-b7f3-74c103f425a1.png)
+![image](https://user-images.githubusercontent.com/120376767/214043762-c9cd30a4-d5c1-4279-a91d-8ff3a4306a59.png)
 
 Design 3
 
