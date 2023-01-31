@@ -21,10 +21,9 @@
 
 # Selected Design
 
+![image](https://user-images.githubusercontent.com/120376767/215712484-7f2cd95c-2de5-43c7-a024-4f3aaf5e816d.png)
 
-![image](https://user-images.githubusercontent.com/120376767/215711823-ab16a917-34de-40e1-89e8-3b956c9a2589.png
 
- 
 # Function Clustering
 ![image](https://user-images.githubusercontent.com/120376767/212736780-fc5b9978-efce-4886-895c-b927db25062f.png)
 
