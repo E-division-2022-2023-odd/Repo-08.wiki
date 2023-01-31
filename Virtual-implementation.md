@@ -38,6 +38,9 @@
 ![Screenshot 2023-01-31 211008](https://user-images.githubusercontent.com/120378931/215808506-89ba263b-38cd-4353-a416-f321055e7f65.png)
 
 ## Bill of materials
+#indication unit
+![Screenshot 2023-01-31 214557](https://user-images.githubusercontent.com/120378931/215818398-735e6e27-6ee5-478f-a89e-f03c7aa27d44.png)
+
 # Full model
 # 3d modelling
 
