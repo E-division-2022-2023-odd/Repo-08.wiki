@@ -32,12 +32,13 @@
 |15|8|
 |10|12|
 |3.5|30|
+
 We select 200 rpm motor and 0.5 Kg/-cm Torque
 
 # Battery Sizing
 
-|SL NO|COMPONENTS|QUANTITES|OPERATING VOLTAGE|TOTAL CURRENT|
-|-----|----------|---------|-----------------|-------------|
+|SL NO|COMPONENTS|QUANTITES|OPERATING VOLTAGE|OPERATING CURRENT OF EACH VOLTAGE|TOTAL CURRENT|
+|-----|----------|---------|-----------------|---------------------------------|-------------|
 |1|DC Motor|2|12V|300mA|300*2=600mA|
 |2|Arduino Mega 2560|1|5V|40mA|40*1=40mA|
 |3|Led|1|2V|20mA|20*1=20mA|
