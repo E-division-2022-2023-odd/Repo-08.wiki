@@ -18,4 +18,9 @@
 
 ![image](https://user-images.githubusercontent.com/120376767/215674695-0849dda7-6452-4d00-b059-dcc1d2d8cc1d.png)
 
+# 3 d modelling
+
+![image](https://user-images.githubusercontent.com/120376767/215676975-614dbadf-c2ed-4840-8703-c563ebf3ebcc.png)
+
+
 
