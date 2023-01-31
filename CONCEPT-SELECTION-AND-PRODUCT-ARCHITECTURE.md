@@ -20,7 +20,8 @@
 |||Total score|48|10|-9|0|
 
 # Selected Design
-![image](https://user-images.githubusercontent.com/120376767/214043475-b9f19785-98c5-4b4c-a3ca-87efac2de1e4.png)
+
+![image](https://user-images.githubusercontent.com/120376767/215711823-ab16a917-34de-40e1-89e8-3b956c9a2589.png
  
 # Function Clustering
 ![image](https://user-images.githubusercontent.com/120376767/212736780-fc5b9978-efce-4886-895c-b927db25062f.png)
