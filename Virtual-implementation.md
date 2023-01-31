@@ -29,14 +29,18 @@
 ![image](https://user-images.githubusercontent.com/120376767/215674695-0849dda7-6452-4d00-b059-dcc1d2d8cc1d.png)
 
 ## Flowchart
+
+![Screenshot 2023-01-31 211008](https://user-images.githubusercontent.com/120378931/215808351-9913d5b0-afbc-4a93-ab12-7f2cd4c4.png)
+
 ## Circuit Diagram
+![Screenshot 2023-01-31 211008](https://user-images.githubusercontent.com/120378931/215808506-89ba263b-38cd-4353-a416-f321055e7f65.png)
+
 ## Bill of materials
-
 # Full model
-
-# 3 d modelling
+# 3d modelling
 
 ![image](https://user-images.githubusercontent.com/120376767/215676975-614dbadf-c2ed-4840-8703-c563ebf3ebcc.png)
+
 
 
 
