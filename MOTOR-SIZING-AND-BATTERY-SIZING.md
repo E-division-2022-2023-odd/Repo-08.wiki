@@ -33,7 +33,7 @@
 |10|12|
 |3.5|30|
 
-We select 200 rpm motor and 0.5 Kg/-cm Torque
+We select 1000 rpm motor and 0.12 Kg/-cm Torque
 
 # Battery Sizing
 
