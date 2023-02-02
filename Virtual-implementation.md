@@ -22,6 +22,7 @@
 |2|Foam sheet|-|3|
 |3|Ping pong balls|-|5|
 |4|Glue Gun |-|1|
+|5|Arcylic sheet|-|-|
 
 
 # Launching Unit 
